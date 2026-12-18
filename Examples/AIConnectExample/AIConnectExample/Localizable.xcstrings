@@ -1,0 +1,882 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Account.Menu" : {
+      "comment" : "Toolbar menu for signing in to and out of the user's AI account.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account"
+          }
+        }
+      }
+    },
+    "Account.SignInOpenRouter" : {
+      "comment" : "Account menu button. OpenRouter is a product name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in with OpenRouter"
+          }
+        }
+      }
+    },
+    "Account.SignInPrompt" : {
+      "comment" : "Account menu line when signed out.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in to have your AI find and tell about places"
+          }
+        }
+      }
+    },
+    "Account.SignInTensorPass" : {
+      "comment" : "Account menu button. TensorPass is a product name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in with TensorPass"
+          }
+        }
+      }
+    },
+    "Account.SignOut" : {
+      "comment" : "Account menu button that signs out of the AI account.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign out"
+          }
+        }
+      }
+    },
+    "Account.SignedIn" : {
+      "comment" : "Account menu line when signed in. The variable is the AI account, such as 'OpenRouter' or 'TensorPass · smart'.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your AI: %(account)@"
+          }
+        }
+      }
+    },
+    "Account.TensorPass" : {
+      "comment" : "Name of a TensorPass account. TensorPass is a product name; the variable is the plan level, such as 'smart'.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TensorPass · %(model)@"
+          }
+        }
+      }
+    },
+    "CarPlay.AlongARoute" : {
+      "comment" : "CarPlay list row shown when no route is planned.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Along a route"
+          }
+        }
+      }
+    },
+    "CarPlay.AlongYourRoute" : {
+      "comment" : "CarPlay list row, and list title, for interesting places along the route. Keep it short.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Along your route"
+          }
+        }
+      }
+    },
+    "CarPlay.Asking" : {
+      "comment" : "Shown in CarPlay while the AI looks for interesting places. Keep it short.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asking your AI…"
+          }
+        }
+      }
+    },
+    "CarPlay.EndRoute" : {
+      "comment" : "CarPlay list row that ends the route.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "End route"
+          }
+        }
+      }
+    },
+    "CarPlay.Nearby" : {
+      "comment" : "CarPlay list row that finds interesting places around the user. Keep it short.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearby"
+          }
+        }
+      }
+    },
+    "CarPlay.NearbyDetail" : {
+      "comment" : "Second line of the CarPlay 'Nearby' row.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interesting places around you"
+          }
+        }
+      }
+    },
+    "CarPlay.PlanOnIPhone" : {
+      "comment" : "Second line of the CarPlay 'Along a route' row.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plan a route on your iPhone first"
+          }
+        }
+      }
+    },
+    "CarPlay.Title" : {
+      "comment" : "Title of the app's main CarPlay screen.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interesting places"
+          }
+        }
+      }
+    },
+    "Common.Cancel" : {
+      "comment" : "Button that closes the destination search without picking one.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "Common.OK" : {
+      "comment" : "Button that closes an alert.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Common.Stop" : {
+      "comment" : "Button that stops reading a place aloud.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop"
+          }
+        }
+      }
+    },
+    "Destination.SearchPrompt" : {
+      "comment" : "Placeholder of the destination search field.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search for a place or address"
+          }
+        }
+      }
+    },
+    "Destination.Title" : {
+      "comment" : "Title of the screen where the user searches for a destination.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Route to"
+          }
+        }
+      }
+    },
+    "Destination.Unnamed" : {
+      "comment" : "Destination search result that has no name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unnamed place"
+          }
+        }
+      }
+    },
+    "Error.NoCredits" : {
+      "comment" : "Shown when the AI account has run out of credits.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your account has no credits left."
+          }
+        }
+      }
+    },
+    "Error.NotSignedIn" : {
+      "comment" : "Shown on a place's page when the user is signed out.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in to hear an AI-written story about this place."
+          }
+        }
+      }
+    },
+    "Error.Other" : {
+      "comment" : "Any other error. The variable is the system's error message, already localized.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(message)@"
+          }
+        }
+      }
+    },
+    "Error.OverLimit" : {
+      "comment" : "Shown when the AI account is rate limited.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your account is over its limit. Try again in a moment."
+          }
+        }
+      }
+    },
+    "Error.Provider" : {
+      "comment" : "Shown when the AI provider returned an error. The variables are the HTTP status code and the provider's message.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The provider answered %1$(status)lld: %2$(message)@"
+          }
+        }
+      }
+    },
+    "Error.SignInEnded" : {
+      "comment" : "Shown when the AI account's sign in expired.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your sign in ended. Sign in again."
+          }
+        }
+      }
+    },
+    "Error.SignInRefused" : {
+      "comment" : "Shown when the AI provider refused the sign in. The variable is the provider's reason code.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The sign in did not go through (%(reason)@)."
+          }
+        }
+      }
+    },
+    "Error.TensorPassNoPlan" : {
+      "comment" : "Shown when the TensorPass account has no plan. TensorPass is a product name; keep tensorpass.app as is.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your TensorPass account has no active plan. Subscribe at tensorpass.app, then try again."
+          }
+        }
+      }
+    },
+    "Error.Tool" : {
+      "comment" : "Shown when a tool the AI used failed. The variable is the tool's error message.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A tool failed: %(message)@"
+          }
+        }
+      }
+    },
+    "Error.UnreadableAnswer" : {
+      "comment" : "Shown when the AI's answer could not be read as a list of places.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The answer was not a list of places."
+          }
+        }
+      }
+    },
+    "Map.AlongRoute" : {
+      "comment" : "Map button, shown while a route is planned: finds interesting places along the route.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Along the route"
+          }
+        }
+      }
+    },
+    "Map.Destination" : {
+      "comment" : "Map pin for the route's destination, when the destination has no name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Destination"
+          }
+        }
+      }
+    },
+    "Map.FindNearMe" : {
+      "comment" : "Main map button, shown when the user's location is on the visible map. Asks the AI for interesting places in the visible map area.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Find interesting places near me"
+          }
+        }
+      }
+    },
+    "Map.FindOnMap" : {
+      "comment" : "Main map button, shown when the user's location is not on the visible map. Asks the AI for interesting places in the visible map area.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Find interesting locations on map"
+          }
+        }
+      }
+    },
+    "Map.Here" : {
+      "comment" : "Small map button next to 'Along the route': finds interesting places in the visible map area instead.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Here"
+          }
+        }
+      }
+    },
+    "Map.PlanRoute" : {
+      "comment" : "Toolbar button that opens the search for a destination to route to.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Route"
+          }
+        }
+      }
+    },
+    "Map.ShowPlaces" : {
+      "comment" : "Toolbar button that shows the list of places found.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Places"
+          }
+        }
+      }
+    },
+    "Map.Title" : {
+      "comment" : "Title of the iPhone map screen.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearby"
+          }
+        }
+      }
+    },
+    "Place.About" : {
+      "comment" : "Heading of what the AI wrote about a place.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About this place"
+          }
+        }
+      }
+    },
+    "Place.BasicDescription" : {
+      "comment" : "Read aloud when the AI can't tell about a place. The variables are its kind in lowercase, such as 'museum', and its distance, such as '2 km away'.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A %1$(category)@, %2$(distance)@."
+          }
+        }
+      }
+    },
+    "Place.BasicDescriptionInTown" : {
+      "comment" : "Read aloud when the AI can't tell about a place. The variables are its kind in lowercase, its distance, such as '2 km away', and its town.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A %1$(category)@, %2$(distance)@, in %3$(town)@."
+          }
+        }
+      }
+    },
+    "Place.DefaultCategory" : {
+      "comment" : "Kind of a place when the AI gave none.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Place"
+          }
+        }
+      }
+    },
+    "Place.DescriptionWithSummary" : {
+      "comment" : "Read aloud when the AI can't tell about a place. The variables are a sentence describing the place and the AI's one-sentence summary of it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$(description)@ %2$(summary)@"
+          }
+        }
+      }
+    },
+    "Place.Detail" : {
+      "comment" : "Line under a place's name. The variables are its kind, such as 'Museum', and its distance, such as '2 km away'.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$(category)@ · %2$(distance)@"
+          }
+        }
+      }
+    },
+    "Place.DirectionsInMaps" : {
+      "comment" : "Button that opens the Maps app with directions to the place.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Directions in Maps"
+          }
+        }
+      }
+    },
+    "Place.DistanceAlongRoute" : {
+      "comment" : "Distance from the route's start to a place along it. The variable is a distance, such as '12 km'.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(distance)@ along the route"
+          }
+        }
+      }
+    },
+    "Place.DistanceAway" : {
+      "comment" : "Distance from the user to a place. The variable is a distance, such as '2 km'.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%(distance)@ away"
+          }
+        }
+      }
+    },
+    "Place.Listen" : {
+      "comment" : "Button that reads the place aloud.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen"
+          }
+        }
+      }
+    },
+    "Place.RouteHere" : {
+      "comment" : "Button that plans a route to the place in this app.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Route here"
+          }
+        }
+      }
+    },
+    "Place.Speaking" : {
+      "comment" : "Accessibility label of the icon showing that a place is being read aloud.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speaking"
+          }
+        }
+      }
+    },
+    "Place.Writing" : {
+      "comment" : "Shown while the AI writes about a place.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Writing about this place…"
+          }
+        }
+      }
+    },
+    "Places.Asking" : {
+      "comment" : "Shown while the AI looks for interesting places.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asking your AI for interesting places…"
+          }
+        }
+      }
+    },
+    "Places.NothingFound" : {
+      "comment" : "Title shown when a search for interesting places found none or failed.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing found"
+          }
+        }
+      }
+    },
+    "Places.SearchAgain" : {
+      "comment" : "Button that runs the search for interesting places again.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search again"
+          }
+        }
+      }
+    },
+    "Places.TitleAlongRoute" : {
+      "comment" : "Title of the list of places found along the route.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Along the route"
+          }
+        }
+      }
+    },
+    "Places.TitleNearby" : {
+      "comment" : "Title of the list of places found in the map area.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interesting places"
+          }
+        }
+      }
+    },
+    "Route.End" : {
+      "comment" : "Button in the route banner that ends the route.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "End"
+          }
+        }
+      }
+    },
+    "Route.Failed" : {
+      "comment" : "Message when planning a route failed. The variables are the destination's name and the system's reason.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No route to %1$(destination)@: %2$(reason)@"
+          }
+        }
+      }
+    },
+    "Route.FailedTitle" : {
+      "comment" : "Title of the alert when no route could be planned.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No route"
+          }
+        }
+      }
+    },
+    "Route.FailedUnnamed" : {
+      "comment" : "Message when planning a route to a place without a name failed. The variable is the system's reason.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No route to this place: %(reason)@"
+          }
+        }
+      }
+    },
+    "Route.NotFound" : {
+      "comment" : "Message when the maps service returned no route. The variable is the destination's name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No route to %(destination)@."
+          }
+        }
+      }
+    },
+    "Route.NotFoundUnnamed" : {
+      "comment" : "Message when the maps service returned no route to a place without a name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No route to this place."
+          }
+        }
+      }
+    },
+    "Route.Summary" : {
+      "comment" : "Route banner. The variables are the destination's name, the driving time and the driving distance.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$(destination)@ · %2$(time)@ · %3$(distance)@"
+          }
+        }
+      }
+    },
+    "Route.SummaryUnnamed" : {
+      "comment" : "Route banner when the destination has no name. The variables are the driving time and the driving distance.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$(time)@ · %2$(distance)@"
+          }
+        }
+      }
+    },
+    "Search.LocationUnknown" : {
+      "comment" : "Shown when the user's location is unknown and no map area is shown.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your location is not known yet. Move the map to an area to search."
+          }
+        }
+      }
+    },
+    "Search.NoneAlongRoute" : {
+      "comment" : "Shown when the AI found no places along the route.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your AI found no interesting places along this route."
+          }
+        }
+      }
+    },
+    "Search.NoneInArea" : {
+      "comment" : "Shown when the AI found no places in the map area.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your AI found no interesting places in this area. Try moving the map."
+          }
+        }
+      }
+    },
+    "Search.SignIn" : {
+      "comment" : "Shown when the user searches for places while signed out.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in to have your AI find interesting places."
+          }
+        }
+      }
+    },
+    "SignIn.FailedTitle" : {
+      "comment" : "Title of the alert when signing in to the AI account fails.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sign in failed"
+          }
+        }
+      }
+    },
+    "Tool.Allow" : {
+      "comment" : "Alert button that lets the AI run the tool.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow"
+          }
+        }
+      }
+    },
+    "Tool.AllowTitle" : {
+      "comment" : "Title of the alert asking the user to allow the AI to run a tool. The variable is the tool's name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow %(tool)@?"
+          }
+        }
+      }
+    },
+    "Tool.Refuse" : {
+      "comment" : "Alert button that stops the AI from running the tool.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refuse"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
